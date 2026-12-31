@@ -1,16 +1,11 @@
 module github.com/husarnet/husarnet/cli/v2
 
-go 1.21
-
-toolchain go1.21.1
+go 1.25.0
 
 require (
-	github.com/gobeam/stringy v0.0.7
 	github.com/kardianos/service v1.2.2
 	github.com/pterm/pterm v0.12.79
-	github.com/rjNemo/underscore v0.6.1
 	github.com/urfave/cli/v3 v3.0.0-beta1
-	golang.org/x/text v0.16.0
 )
 
 require (
@@ -22,6 +17,7 @@ require (
 	github.com/sergi/go-diff v1.3.1 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	golang.org/x/term v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 require (
